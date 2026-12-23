@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: Azeroth Journal
+## Notes: Personal progress, recording anchors and quiet bookmarks. Use /azerothjournal status.
+## Version: 0.1.0
+## SavedVariablesPerCharacter: AzerothJournalDB
+
+Core.lua
+Export.lua
+UI.lua
+Adapter.lua

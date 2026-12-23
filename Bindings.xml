@@ -1,0 +1,5 @@
+<Bindings>
+    <Binding name="AZEROTHJOURNAL_MARK" header="AZEROTHJOURNAL">
+        AzerothJournal_Mark()
+    </Binding>
+</Bindings>
